@@ -29,13 +29,9 @@
 ###
 
 <p>
-I began my journey by exploring and analyzing existing interfaces and codebases, which naturally led me to focus on crafting more refined and user-centered experiences.<br><br>
+I began my journey by exploring and analyzing existing interfaces and codebases, which naturally led me to focus on crafting more refined and user-centered experiences. Currently, I am deepening my understanding of UI/UX principles while expanding my expertise in mobile and web application development, mixed reality simulations, and AI-driven image processing.<br>
 
-Currently, I am deepening my understanding of UI/UX principles while expanding my expertise in mobile and web application development, mixed reality simulations, and AI-driven image processing.<br><br>
-
-My goal is to develop products that seamlessly combine strong technical foundations with thoughtful design—delivering clean interfaces, intuitive user experiences, and meaningful functionality.<br><br>
-
-I often find myself reimagining and improving application interfaces even while debugging code, reflecting my passion for both design and development.
+My goal is to develop products that seamlessly combine strong technical foundations with thoughtful design—delivering clean interfaces, intuitive user experiences, and meaningful functionality. I often find myself reimagining and improving application interfaces even while debugging code, reflecting my passion for both design and development.<br>
 </p>
 
 ###
@@ -135,6 +131,8 @@ I often find myself reimagining and improving application interfaces even while 
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/processing/processing-original.svg" height="40" alt="processing logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
 </div>
 
@@ -145,15 +143,21 @@ I often find myself reimagining and improving application interfaces even while 
 ###
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/genuka-hettiarachchi-4bb4182b8/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
 </div>
 
 ###
-<h2 align="left">GitHub Stats</h2>
+
+### 
+<h2 align="left">Spotify Playing 🎧</h2>
+
+ 
+[![Spotify](https://novatorem.bgstatic.vercel.app/api/spotify?user=31sdmw6d5go5w3xcednhoqcqpp3e)](https://open.spotify.com/user/31sdmw6d5go5w3xcednhoqcqpp3e)
+
+###
+<h2 align="left">GitHub Stats <img align="right" src="http://estruyf-github.azurewebsites.net/api/VisitorHit?user=GenukaHettiarachchi&repo=GenukaHettiarachchi&countColorcountColor&countColor=%237B1E7B"/></h2>
 
 <p align="center">
   <a href="https://github.com/GenukaHettiarachchi">
@@ -168,6 +172,5 @@ I often find myself reimagining and improving application interfaces even while 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
 </div>
-
 
 ###
