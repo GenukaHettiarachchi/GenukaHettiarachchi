@@ -1,14 +1,26 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
 </div>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
+
 ###
 
-<h1 align="left">What's up!</h1>
+<h1 align="center">
+  Hey 
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" height="30px" width="30px"> 
+  I'm Genuka Hettiarachchi 
+  <a href="https://giving-development-411792.framer.app/" target="_blank">
+    🔗
+  </a>
+</h1>
+
 
 ###
 
-<p align="left">Hello! I’m Genuka Hettiarachchi — a problem-solver, experimenter, and builder of cool things. My work spans across UI/UX Designing, Mobile Apps, Web Apps, AI/ML, Image Processing, Game Development and Mixed Reality, blending creativity with engineering.</p>
+<p align="left">A problem-solver, experimenter, and builder of cool things. My work spans across UI/UX Designing, Mobile Apps, Web Apps, AI/ML, Image Processing, Game Development and Mixed Reality, blending creativity with engineering.</p>
 
 ###
 
@@ -16,11 +28,19 @@
 
 ###
 
-<p align="left">💻 Started my journey breaking interfaces and code alike — which naturally pushed me toward designing better user experiences *and* building smarter apps.<br>🌱 Learning deeper UI/UX principles while also expanding skills in Mobile App development, Web App development, Mixed Reality simulations, and AI-powered image processing.<br>🚀 Working toward creating products that are both beautifully designed and technically strong, blending clean UI, intuitive UX, and meaningful functionality.<br>😄 I have a habit of redesigning an app’s UI in my mind while debugging its code — multitasking at its finest.</p>
+<p>
+I began my journey by exploring and analyzing existing interfaces and codebases, which naturally led me to focus on crafting more refined and user-centered experiences.<br><br>
+
+Currently, I am deepening my understanding of UI/UX principles while expanding my expertise in mobile and web application development, mixed reality simulations, and AI-driven image processing.<br><br>
+
+My goal is to develop products that seamlessly combine strong technical foundations with thoughtful design—delivering clean interfaces, intuitive user experiences, and meaningful functionality.<br><br>
+
+I often find myself reimagining and improving application interfaces even while debugging code, reflecting my passion for both design and development.
+</p>
 
 ###
 
-<h2 align="left">I code with</h2>
+<h2 align="left">I Code With</h2>
 
 ###
 
@@ -133,15 +153,21 @@
 </div>
 
 ###
+<h2 align="left">GitHub Stats</h2>
 
-<div align="center">
-  <img height="200" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHlhMzMwYzlhbGtjODJ6Ynh6bGlpbGRqNjhocTNwOTlwNG8wbm91OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eR7OEDQDyA7Cg/giphy.gif"  />
-</div>
+<p align="center">
+  <a href="https://github.com/GenukaHettiarachchi">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GenukaHettiarachchi&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+  </a>
+  <a href="https://github.com/GenukaHettiarachchi">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GenukaHettiarachchi&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="GenukaHettiarachchi's GitHub Stats" />
+  </a>
+</p>
 
 ###
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
 </div>
+
 
 ###
